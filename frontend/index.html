@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Maintenance Tracker</title>
+
+    <!-- CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Main Header -->
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">🏫</span>
+            <div>
+                <h2>CampusCare</h2>
+                <p>Maintenance Tracker</p>
+            </div>
+        </div>
+
+        <div class="header-label">
+            Campus Maintenance Portal
+        </div>
+    </header>
+
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+            <div>
+                <p class="welcome-tag">CAMPUS SUPPORT SYSTEM</p>
+                <h1>Campus Maintenance Tracker</h1>
+                <p>
+                    Report campus maintenance issues and track their
+                    progress in one place.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- Request Form -->
+        <section class="form-section">
+
+            <div class="section-heading">
+                <h2>Report a Maintenance Issue</h2>
+                <p>Provide the details of the issue you are facing.</p>
+            </div>
+
+            <form id="requestForm">
+
+                <div class="form-group">
+                    <label for="location">Location</label>
+                    <input
+                        type="text"
+                        id="location"
+                        placeholder="Example: Block B, Room 204"
+                        maxlength="100"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Issue Description</label>
+                    <textarea
+                        id="description"
+                        placeholder="Describe the maintenance issue..."
+                        maxlength="255"
+                        required
+                    ></textarea>
+                </div>
+
+                <button type="submit" id="submitBtn">
+                    Submit Request
+                </button>
+
+                <p id="formMessage"></p>
+
+            </form>
+
+        </section>
+
+
+        <!-- Maintenance Requests -->
+        <section class="requests-section">
+
+            <div class="requests-heading">
+                <div>
+                    <h2>Maintenance Requests</h2>
+                    <p>View and manage reported campus issues.</p>
+                </div>
+
+                <button id="refreshBtn" class="refresh-btn">
+                    ↻ Refresh
+                </button>
+            </div>
+
+
+            <!-- Status Filter -->
+            <div class="filter-section">
+                <label for="statusFilter">Filter by Status:</label>
+
+                <select id="statusFilter">
+                    <option value="all">All Requests</option>
+                    <option value="open">Open</option>
+                    <option value="in_progress">In Progress</option>
+                    <option value="resolved">Resolved</option>
+                </select>
+            </div>
+
+
+            <!-- Requests Table -->
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Request ID</th>
+                            <th>Location</th>
+                            <th>Description</th>
+                            <th>Status</th>
+                            <th>Update Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="requestsTableBody">
+                        <tr>
+                            <td colspan="5">Loading requests...</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p id="requestsMessage"></p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>CampusCare | Campus Maintenance Tracker</p>
+    </footer>
+
+
+    <!-- JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>

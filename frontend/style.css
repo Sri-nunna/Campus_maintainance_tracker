@@ -1,0 +1,321 @@
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #263248;
+}
+
+/* Header */
+.header {
+    background-color: #ffffff;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e5e9f0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    font-size: 35px;
+}
+
+.logo h2 {
+    font-size: 21px;
+    color: #243b63;
+}
+
+.logo p {
+    font-size: 12px;
+    color: #7b8798;
+    margin-top: 3px;
+}
+
+.header-label {
+    background-color: #edf2ff;
+    color: #3157a4;
+    padding: 9px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* Main Container */
+.container {
+    width: 86%;
+    max-width: 1250px;
+    margin: 35px auto;
+}
+
+/* Welcome Section */
+.welcome-section {
+    background: linear-gradient(120deg, #243b63, #4268a8);
+    color: white;
+    padding: 38px;
+    border-radius: 12px;
+    margin-bottom: 28px;
+}
+
+.welcome-tag {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #c8d8ff;
+    margin-bottom: 12px;
+}
+
+.welcome-section h1 {
+    font-size: 29px;
+    margin-bottom: 12px;
+}
+
+.welcome-section p:last-child {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #e2eaff;
+}
+
+/* Common Sections */
+.form-section,
+.requests-section {
+    background-color: #ffffff;
+    padding: 28px;
+    border-radius: 12px;
+    margin-bottom: 28px;
+    border: 1px solid #e7eaf0;
+}
+
+.section-heading h2,
+.requests-heading h2 {
+    font-size: 20px;
+    color: #243b63;
+    margin-bottom: 7px;
+}
+
+.section-heading p,
+.requests-heading p {
+    font-size: 13px;
+    color: #7b8798;
+    margin-bottom: 22px;
+}
+
+/* Form */
+.form-group {
+    margin-bottom: 19px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dce1ea;
+    border-radius: 7px;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #4268a8;
+    box-shadow: 0 0 0 3px #4268a81a;
+}
+
+.form-group textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+#submitBtn {
+    background-color: #315da5;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#submitBtn:hover {
+    background-color: #24477f;
+}
+
+/* Requests Heading */
+.requests-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.refresh-btn {
+    background-color: #edf2ff;
+    color: #315da5;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.refresh-btn:hover {
+    background-color: #dce7ff;
+}
+
+/* Filter */
+.filter-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.filter-section label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.filter-section select {
+    padding: 9px 12px;
+    border: 1px solid #dce1ea;
+    border-radius: 6px;
+    background-color: white;
+}
+
+/* Table */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 700px;
+}
+
+thead {
+    background-color: #f1f4fa;
+}
+
+th,
+td {
+    padding: 15px 12px;
+    text-align: left;
+    border-bottom: 1px solid #e8ebf1;
+    font-size: 13px;
+}
+
+th {
+    color: #52617a;
+    font-size: 12px;
+}
+
+td {
+    color: #43516a;
+}
+
+/* Status Labels */
+.status-badge {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.status-open {
+    background-color: #fff1d6;
+    color: #a66a00;
+}
+
+.status-in_progress {
+    background-color: #e5efff;
+    color: #315da5;
+}
+
+.status-resolved {
+    background-color: #dcf6e7;
+    color: #21834b;
+}
+
+/* Status Update Dropdown */
+.status-select {
+    padding: 7px;
+    border: 1px solid #dce1ea;
+    border-radius: 6px;
+    background-color: white;
+    font-size: 12px;
+}
+
+/* Messages */
+#formMessage,
+#requestsMessage {
+    margin-top: 14px;
+    font-size: 13px;
+}
+
+/* Footer */
+.footer {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #e5e9f0;
+    color: #7b8798;
+    font-size: 12px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+    .header {
+        padding: 16px 5%;
+    }
+
+    .header-label {
+        display: none;
+    }
+
+    .container {
+        width: 92%;
+        margin: 22px auto;
+    }
+
+    .welcome-section {
+        padding: 25px;
+    }
+
+    .welcome-section h1 {
+        font-size: 23px;
+    }
+
+    .form-section,
+    .requests-section {
+        padding: 20px;
+    }
+
+    .requests-heading {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .filter-section {
+        flex-wrap: wrap;
+    }
+}
