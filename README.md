@@ -400,3 +400,7 @@ This project demonstrates practical implementation of REST API development, data
 GitHub: [Sri-nunna](https://github.com/Sri-nunna)
 
 **Project Repository:** [Campus Maintenance Tracker](https://github.com/Sri-nunna/Campus_maintainance_tracker)
+<img width="1897" height="953" alt="image" src="https://github.com/user-attachments/assets/06054c41-b007-4843-9040-335eb5053087" />
+<img width="1825" height="876" alt="image" src="https://github.com/user-attachments/assets/e3fc0af2-368f-42a8-b6ef-5a5e3ff292cd" />
+
+
